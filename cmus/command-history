@@ -1,0 +1,10 @@
+q
+add music
+w
+add /home/arsoniv/music
+clear
+reload
+rescan
+reset
+add ~/music
+add music/

@@ -1,0 +1,9 @@
+# Appearance
+font=JetBrainsMono Nerd Font 10
+background-color=#101020
+text-color=#ffffff
+border-color=#ffffff
+border-size=1
+border-radius=8
+padding=10
+margin=20

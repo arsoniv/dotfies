@@ -1,0 +1,37 @@
+{
+  "height": 5,
+  "margin-top": 8,
+  "margin-left": 8,
+  "margin-right": 8,
+  "layer": "top",
+  "modules-left": ["hyprland/workspaces"],
+  "modules-center": ["hyprland/window"],
+  "modules-right": ["pulseaudio", "battery", "clock"],
+
+  "battery": {
+    "bat": "BAT0",
+    "interval": 1,
+    "format": "<span color='#cdd6f4'>BAT </span><span color='#ffffff'>{capacity}</span>",
+    "tooltip": false
+  },
+
+  "pulseaudio": {
+    "format": "<span color='#cdd6f4'>VOL </span><span color='#ffffff'>{volume}</span>",
+    "format-muted": "mut",
+    "scroll-step": 5,
+    "tooltip": false
+  },
+
+  "clock": {
+    "format": "{:%H:%M}",
+    "tooltip": false
+  },
+
+
+"hyprland/window": {
+  "format": "{title}",
+  "max-length": 50,
+  "tooltip": false,
+}
+}
+

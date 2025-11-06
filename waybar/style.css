@@ -1,0 +1,115 @@
+* {
+  padding: 0;
+  margin: 0;
+  min-height: 0;
+  border: none;
+  text-shadow: none;
+  transition: none;
+  box-shadow: none;
+  font-family: "Jetbrains Mono Nerd Font", monospace;
+  font-size: 18px;
+}
+
+window#waybar {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 0 0px;
+  border-radius: 12px;
+  border: 1px solid #8d96b4;
+}
+
+#window {
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0 15px;
+  font-size: 16px;
+}
+
+/*
+.modules-left {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 0 0px;
+  border-radius: 12px;
+  border: 2px solid #cdd6f4;
+}
+
+.modules-center {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 0 0px;
+  border-radius: 12px;
+  border: 2px solid #cdd6f4;
+}
+
+
+.modules-right {
+  background-color: rgba(0, 0, 0, 0.8);
+  padding: 0 0px;
+  border-radius: 12px;
+  border: 2px solid #cdd6f4;
+}
+*/
+
+#workspaces {
+  margin: 3px;
+  border-radius: 12px;
+  color: black;
+}
+
+#workspaces button {
+  background-color: rgba(0, 0, 0, 0);
+  padding: 0 10px;
+  border-radius: 8px;
+  margin: 4px;
+  color: #cdd6f4;
+}
+
+#workspaces button:hover {
+  background-color: rgba(0, 0, 0, 0);
+  padding: 0 10px;
+  border-radius: 8px;
+  margin: 4px;
+  color: #cdd6f4;
+}
+
+#workspaces button.active {
+  background-color: #cdd6f4;
+  padding: 0 10px;
+  border-radius: 8px;
+  margin: 4px;
+  color: black;
+}
+
+#workspaces button.active:hover {
+  background-color: #cdd6f4;
+  padding: 0 10px;
+  border-radius: 8px;
+  margin: 4px;
+  color: #cdd6f4;
+}
+
+#clock {
+  color: #ffffff;
+  font-weight: 600;
+  padding: 0 15px;
+  font-size: 16px;
+}
+
+#tray {
+  color: #cdd6f4;
+  font-weight: 600;
+  padding: 0 10px;
+  font-size: 16px;
+}
+
+#battery {
+  color: #cdd6f4;
+  font-weight: 600;
+  padding: 0 12px;
+  font-size: 16px;
+}
+
+#pulseaudio {
+  color: #cdd6f4;
+  font-weight: 600;
+  padding: 0 12px;
+  font-size: 16px;
+}
