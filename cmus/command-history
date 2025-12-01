@@ -1,8 +1,17 @@
 q
+live-filter :q
+set continue 
+set continue true
+set continue 1
+set continue truw
+filter 
+FILTER
+Q
 add music
+clear
+live-filter 21
 w
 add /home/arsoniv/music
-clear
 reload
 rescan
 reset

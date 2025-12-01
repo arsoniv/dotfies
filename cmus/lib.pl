@@ -140,31 +140,31 @@
 /home/arsoniv/music/Pink Floyd_The Dark Side of the Moon_08_Any Colour You Like.flac
 /home/arsoniv/music/Pink Floyd_The Dark Side of the Moon_09_Brain Damage.flac
 /home/arsoniv/music/Pink Floyd_The Dark Side of the Moon_10_Eclipse.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-01_Hey You.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-01_In the Flesh.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-02_Is There Anybody Out There.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-02_The Thin Ice.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-03_Another Brick in the Wall, Part 1.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-03_Nobody Home.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-04_The Happiest Days of Our Lives.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-04_Vera.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-05_Another Brick in the Wall, Part 2.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-05_Bring the Boys Back Home.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-06_Comfortably Numb.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-06_Mother.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-07_Goodbye Blue Sky.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-07_The Show Must Go On.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-08_Empty Spaces.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-08_In the Flesh.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-09_Run Like Hell.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-09_Young Lust.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-10_One of My Turns.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-10_Waiting for the Worms.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-11_Don’t Leave Me Now.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-11_Stop.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-12_Another Brick in the Wall, Part 3.flac
-/home/arsoniv/music/Pink Floyd_The Wall_02-12_The Trial.flac
 /home/arsoniv/music/Pink Floyd_The Wall_01-13_Goodbye Cruel World.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-01_Hey You.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-02_Is There Anybody Out There.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-03_Nobody Home.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-04_Vera.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-05_Bring the Boys Back Home.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-06_Comfortably Numb.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-07_The Show Must Go On.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-08_In the Flesh.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-09_Run Like Hell.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-10_Waiting for the Worms.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-11_Stop.flac
+/home/arsoniv/music/Pink Floyd_The Wall_02-12_The Trial.flac
 /home/arsoniv/music/Pink Floyd_The Wall_02-13_Outside the Wall.flac
 /home/arsoniv/music/01 - Pigs on the Wing 1.flac
 /home/arsoniv/music/02 - Dogs.flac
@@ -200,6 +200,7 @@
 /home/arsoniv/music/03 - You Are the Everything (R.E.M.).flac
 /home/arsoniv/music/04 - Stand (R.E.M.).flac
 /home/arsoniv/music/05 - World Leader Pretend (R.E.M.).flac
+/home/arsoniv/music/06 - The Wrong Child.flac
 /home/arsoniv/music/07 - Orange Crush (R.E.M.).flac
 /home/arsoniv/music/08 - Turn You Inside‐Out (R.E.M.).flac
 /home/arsoniv/music/09 - Hairshirt (R.E.M.).flac
@@ -288,6 +289,8 @@
 /home/arsoniv/music/04 - Mother (Remastered 2023).flac
 /home/arsoniv/music/05 - Miss Gradenko (Remastered 2023).flac
 /home/arsoniv/music/06 - Synchronicity II (Remastered 2023).flac
+/home/arsoniv/music/07 - Every Breath You Take.flac
 /home/arsoniv/music/08 - King Of Pain (Remastered 2023).flac
+/home/arsoniv/music/09 - Wrapped Around Your Finger.flac
 /home/arsoniv/music/10 - Tea In The Sahara (Remastered 2023).flac
 /home/arsoniv/music/11 - Murder By Numbers (Remastered 2023).flac

@@ -24,3 +24,6 @@ vim.api.nvim_create_autocmd("TextYankPost", {
 		vim.hl.on_yank()
 	end,
 })
+
+vim.keymap.set("n", "<C-j>", "<C-d>")
+vim.keymap.set("n", "<C-k>", "<C-u>")

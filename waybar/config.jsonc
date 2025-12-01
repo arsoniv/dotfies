@@ -5,7 +5,7 @@
   "margin-right": 8,
   "layer": "top",
   "modules-left": ["hyprland/workspaces"],
-  "modules-center": ["hyprland/window"],
+  "modules-center": [],
   "modules-right": ["pulseaudio", "battery", "clock"],
 
   "battery": {
@@ -17,7 +17,7 @@
 
   "pulseaudio": {
     "format": "<span color='#cdd6f4'>VOL </span><span color='#ffffff'>{volume}</span>",
-    "format-muted": "mut",
+    "format-muted": "<span color='#cdd6f4'>MUT </span><span color='#ffffff'>{volume}</span>",
     "scroll-step": 5,
     "tooltip": false
   },

@@ -12,6 +12,33 @@ return {
 		"saghen/blink.cmp",
 	},
 	config = function()
+		local util = require("lspconfig.util")
+		local lspconfig = require("lspconfig")
+		local configs = require("lspconfig.configs")
+
+		-- Enable debug logging for LSP (comment out after debugging)
+		-- vim.lsp.set_log_level("debug")
+
+		-- Get capabilities early
+		local capabilities = require("blink.cmp").get_lsp_capabilities()
+
+		-- Register axenlsp as a custom LSP server
+		if not configs.axenlsp then
+			configs.axenlsp = {
+				default_config = {
+					cmd = { "/home/arsoniv/projects/axenc/build/axenlsp" },
+					filetypes = { "ax" },
+					root_dir = "./",
+					settings = {},
+				},
+			}
+		end
+
+		-- Setup axenlsp
+		lspconfig.axenlsp.setup({
+			capabilities = capabilities,
+		})
+
 		vim.api.nvim_create_autocmd("LspAttach", {
 			group = vim.api.nvim_create_augroup("kickstart-lsp-attach", { clear = true }),
 			callback = function(event)
@@ -132,8 +159,6 @@ return {
 				end,
 			},
 		})
-
-		local capabilities = require("blink.cmp").get_lsp_capabilities()
 
 		local servers = {
 			clangd = {

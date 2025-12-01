@@ -23,9 +23,10 @@ require("lazy").setup({
 	{ import = "arsoniv.plugins.ui" },
 	{ import = "arsoniv.plugins.lualine" },
 	{ import = "arsoniv.plugins.todo-comments" },
+	{ "arsoniv/axen-treesitter" },
 	{ import = "arsoniv.plugins.treesitter" },
 	{ "nvim-treesitter/playground", event = "BufReadPost" },
-	--{ import = "arsoniv.plugins.copilot" },
+	{ import = "arsoniv.plugins.copilot" },
 	{ import = "arsoniv.plugins.sidekick" },
 }, {
 	checker = { enabled = false },

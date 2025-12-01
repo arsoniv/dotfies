@@ -1,9 +1,20 @@
 local waywall = require("waywall")
 local helpers = require("waywall.helpers")
---local chat = require("chat")
-local priv = require("priv")
---local emote_downloader = require("fetch_emotes")
---local statsoverlay = require("paceman_session_overlay")
+
+local read_file = function(name)
+	local file = io.open("/home/arsoniv/.config/waywall/" .. name, "r")
+	local data = file:read("*a")
+	file:close()
+
+	return data
+end
+
+local plug = require("plug.init")
+plug.setup({
+	dir = "plugins",
+
+	plugins = {},
+})
 
 local config = {
 	input = {
@@ -15,11 +26,19 @@ local config = {
 		confine_pointer = false,
 	},
 	theme = {
-		background = "#222222ff",
+		background = "#22222222",
 		ninb_anchor = "bottomleft",
 		ninb_opacity = 0.7,
 		font_path = "/usr/share/fonts/TTF/JetBrainsMonoNerdFont-SemiBold.ttf",
 		font_size = 25,
+	},
+	shaders = {
+		["cool"] = {
+			fragment = read_file("rainbow.frag"),
+		},
+		["bg"] = {
+			fragment = read_file("bg.frag"),
+		},
 	},
 	experimental = {
 		jit = true,
@@ -40,10 +59,10 @@ helpers.res_image("/home/arsoniv/mcsr/overlay.png", {
 --thin e counter
 helpers.res_mirror({
 	src = { x = 12, y = 36, w = 38, h = 11 },
-	dst = { x = 525, y = 160, w = 180, h = 55 },
+	dst = { x = 525, y = 160, w = 220, h = 70 },
 	color_key = {
 		input = "#dddddd",
-		output = "#dddddd",
+		output = "#282828",
 	},
 }, 380, 900)
 
@@ -53,7 +72,7 @@ helpers.res_mirror({
 	dst = { x = 1130, y = 650, w = 240, h = 252 },
 	color_key = {
 		input = "#e96d4d",
-		output = "#844444",
+		output = "#282828",
 	},
 }, 320, 16384)
 helpers.res_mirror({
@@ -61,7 +80,7 @@ helpers.res_mirror({
 	dst = { x = 1130, y = 650, w = 240, h = 252 },
 	color_key = {
 		input = "#45cb65",
-		output = "#448444",
+		output = "#484848",
 	},
 }, 320, 16384)
 
@@ -71,7 +90,7 @@ helpers.res_mirror({
 	dst = { x = 1150, y = 650, w = 240, h = 252 },
 	color_key = {
 		input = "#e96d4d",
-		output = "#844444",
+		output = "#282828",
 	},
 }, 380, 900)
 helpers.res_mirror({
@@ -79,33 +98,14 @@ helpers.res_mirror({
 	dst = { x = 1150, y = 650, w = 240, h = 252 },
 	color_key = {
 		input = "#45cb65",
-		output = "#448444",
+		output = "#484848",
 	},
 }, 380, 900)
-
--- pre pie numbers
-helpers.res_mirror({
-	src = { x = 0, y = 980, w = 40, h = 48 },
-	dst = { x = 1050, y = 650, w = 240, h = 252 },
-	color_key = {
-		input = "#e96d4d",
-		output = "#844444",
-	},
-}, 100, 1200)
-helpers.res_mirror({
-	src = { x = 0, y = 980, w = 40, h = 48 },
-	dst = { x = 1050, y = 650, w = 240, h = 252 },
-	color_key = {
-		input = "#45cb65",
-		output = "#448444",
-	},
-}, 100, 1200)
 
 local resolutions = {
 	thin = helpers.toggle_res(380, 900),
 	tall = helpers.toggle_res(320, 16384),
 	wide = helpers.toggle_res(1920, 300),
-	pre = helpers.toggle_res(100, 1200),
 }
 
 --ninbot
@@ -113,6 +113,15 @@ local noNinB = true
 local exec_ninb = function()
 	if noNinB then
 		waywall.exec("java -jar /home/arsoniv/mcsr/Ninjabrain-Bot-1.5.1.jar")
+		noNinB = false
+	end
+end
+
+--paceman
+local noPm = true
+local exec_pm = function()
+	if noPm then
+		waywall.exec("java -jar /home/arsoniv/mcsr/paceman-tracker-0.7.1.jar --nogui")
 		noNinB = false
 	end
 end
@@ -133,7 +142,7 @@ end
 
 --local nin_bot_overlay = require("nin_bot")
 --local chat1 = chat("nyachloe", 10, 10, 17)
---local pacemanStatsOverlay = statsoverlay("arsoniv", 25, 1060, 1125, 820, 38, 25)
+--local pacemanStatsOverlay = statsoverlay("arsoniv", 1740, 1070, 38, 25)
 
 config.actions = {
 	["*-f2"] = function()
@@ -141,16 +150,10 @@ config.actions = {
 		resolutions.thin()
 		eyeMode = false
 	end,
-	["*-p"] = toggleEye,
-	["*-5"] = toggleEye,
+	["*-f1"] = toggleEye,
 	["*-y"] = function()
 		waywall.exec("razer-cli --dpi 3200")
 		resolutions.wide()
-		eyeMode = false
-	end,
-	["*-4"] = function()
-		waywall.exec("razer-cli --dpi 3200")
-		resolutions.pre()
 		eyeMode = false
 	end,
 	["shift-1"] = function()
@@ -163,6 +166,38 @@ config.actions = {
 	["ctrl-n"] = exec_ninb,
 
 	--[[
+	["ctrl-m"] = function()
+		exec_pm()
+		pacemanStatsOverlay:open()
+	end,
+
+	["*-slash"] = function()
+		if BG ~= nil then
+			BG:close()
+			BG = nil
+		end
+		BG = waywall.image("/home/arsoniv/mcsr/bg.png", {
+			dst = {
+				x = 0,
+				y = 0,
+				w = 1920,
+				h = 1200,
+			},
+
+			depth = -1,
+			shader = "bg",
+		})
+	end,
+
+	["ctrl-p"] = function()
+		waywall.text("meow meow, i'm a kitty, every day i do silly kitty things like ranked (scary)", {
+			x = 20,
+			y = 40,
+			size = 32,
+			shader = "cool",
+		})
+	end,
+
 	["ctrl-k"] = function()
 		chat1:open()
 	end,

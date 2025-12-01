@@ -1,6 +1,6 @@
 * {
-  padding: 0;
   margin: 0;
+  padding: 0;
   min-height: 0;
   border: none;
   text-shadow: none;
@@ -10,43 +10,41 @@
   font-size: 18px;
 }
 
-window#waybar {
-  background-color: rgba(0, 0, 0, 0.5);
-  padding: 0 0px;
-  border-radius: 12px;
-  border: 1px solid #8d96b4;
+*:hover {
+  background: transparent;
+  color: inherit;
+  box-shadow: transparent;
+  text-shadow: transparent;
+  border-color: transparent;
 }
 
-#window {
+window#waybar {
+  background-color: rgba(0, 0, 0, 0.67);
+  border-radius: 4px;
+  border: 0 solid #8d96b4;
+}
+
+#window,
+#clock,
+#tray,
+#battery,
+#pulseaudio {
   color: #ffffff;
   font-weight: 600;
   padding: 0 15px;
   font-size: 16px;
 }
 
-/*
-.modules-left {
-  background-color: rgba(0, 0, 0, 0.8);
-  padding: 0 0px;
-  border-radius: 12px;
-  border: 2px solid #cdd6f4;
+#tray,
+#battery,
+#pulseaudio {
+  color: #cdd6f4;
+  padding: 0 12px;
 }
 
-.modules-center {
-  background-color: rgba(0, 0, 0, 0.8);
-  padding: 0 0px;
-  border-radius: 12px;
-  border: 2px solid #cdd6f4;
+#tray {
+  padding: 0 10px;
 }
-
-
-.modules-right {
-  background-color: rgba(0, 0, 0, 0.8);
-  padding: 0 0px;
-  border-radius: 12px;
-  border: 2px solid #cdd6f4;
-}
-*/
 
 #workspaces {
   margin: 3px;
@@ -55,61 +53,20 @@ window#waybar {
 }
 
 #workspaces button {
-  background-color: rgba(0, 0, 0, 0);
+  background-color: transparent;
   padding: 0 10px;
-  border-radius: 8px;
   margin: 4px;
+  border-radius: 2px;
   color: #cdd6f4;
 }
 
 #workspaces button:hover {
-  background-color: rgba(0, 0, 0, 0);
-  padding: 0 10px;
-  border-radius: 8px;
-  margin: 4px;
   color: #cdd6f4;
 }
 
-#workspaces button.active {
-  background-color: #cdd6f4;
-  padding: 0 10px;
-  border-radius: 8px;
-  margin: 4px;
-  color: black;
-}
-
+#workspaces button.active,
 #workspaces button.active:hover {
   background-color: #cdd6f4;
-  padding: 0 10px;
-  border-radius: 8px;
-  margin: 4px;
-  color: #cdd6f4;
+  color: rgba(0, 0, 0, 0.67);
 }
 
-#clock {
-  color: #ffffff;
-  font-weight: 600;
-  padding: 0 15px;
-  font-size: 16px;
-}
-
-#tray {
-  color: #cdd6f4;
-  font-weight: 600;
-  padding: 0 10px;
-  font-size: 16px;
-}
-
-#battery {
-  color: #cdd6f4;
-  font-weight: 600;
-  padding: 0 12px;
-  font-size: 16px;
-}
-
-#pulseaudio {
-  color: #cdd6f4;
-  font-weight: 600;
-  padding: 0 12px;
-  font-size: 16px;
-}
